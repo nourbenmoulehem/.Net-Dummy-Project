@@ -1,0 +1,11 @@
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\bin\Debug\net8.0\AM.Core.Domain.deps.json
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\bin\Debug\net8.0\AM.Core.Domain.dll
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\bin\Debug\net8.0\AM.Core.Domain.pdb
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.AssemblyInfoInputs.cache
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.AssemblyInfo.cs
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.dll
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\obj\Debug\net8.0\refint\AM.Core.Domain.dll
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\obj\Debug\net8.0\AM.Core.Domain.pdb
+C:\Users\Nour\OneDrive\Desktop\dotnet porject\AirportManagement\AM.Core.Domain\obj\Debug\net8.0\ref\AM.Core.Domain.dll
